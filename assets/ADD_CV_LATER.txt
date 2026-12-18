@@ -1,0 +1,3 @@
+When Kasun's CV is ready, add the PDF to this folder and name it exactly:
+Kasun_Amarasinghe_CV.pdf
+The Download CV button already points to this filename.

@@ -1,0 +1,4 @@
+Upload/copy Kasun's real CV PDF into this folder and name it exactly:
+Kasun_Amarasinghe_CV.pdf
+
+Then the View CV and Download CV buttons on the website will work.
